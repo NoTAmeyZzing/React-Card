@@ -1,0 +1,13 @@
+*{
+    width: 100%;
+    height: 100%;
+    background-color: aquamarine;
+}
+
+.circle{
+    background-color: bisque;
+    width: 20%;
+    height: 40%;
+    border-radius: 50%;
+    display: flex;
+}
